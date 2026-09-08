@@ -5,7 +5,7 @@
 
 - Actually working on a lab
 
-- You can reach me at **david_attia@live.fr**
+- You can reach me at **david_attia@live.fr** or on LinkedIn
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
