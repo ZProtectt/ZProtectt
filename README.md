@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, ZProtectt here</h1>
-<h3 align="center">A passionate cybersecurity enthusiast, student and future SOC Analyst from France</h3>
+<h1 align="center">Hi 🙂, ZProtectt here</h1>
+<h3 align="center">A passionate sysadmin student, interested in Cybersecurity.</h3>
 
-- 🔭 I’m currently training and learning on **Tryhackme, letsdefend**
+- Currently training and learning on **Tryhackme, letsdefend, cyberdefenders**
 
-- 📫 Actually working on [Secure password manager](private repo)
+- Actually working on a lab
 
-- 📫 How to reach me **david_attia@live.fr**
+- You can reach me at **david_attia@live.fr**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
